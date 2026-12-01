@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Antonio Couto 👋
 
-<!--
-**khoutinho/khoutinho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer from Goiânia, Brazil, focused on AI systems. Computer Science at UFG.
 
-Here are some ideas to get you started:
+- 🤖 At [HugLabs](https://huglabs.ai) I build LLM agent infrastructure in Go and TypeScript: durable agent runs, token cost tracking, multi-step workflows and human-in-the-loop approvals.
+- 📊 Undergraduate NLP researcher at UFG with Prof. Nádia Felix: topic modeling of Brazilian congressional speeches ([discursos-camara](https://github.com/khoutinho/discursos-camara)), paper in preparation.
+- 👁️ Building a browser-based virtual jewelry try-on with PyTorch and MediaPipe.
+- 🛠️ I use Claude Code and Codex daily and spend a lot of time reviewing the code they write.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Go · Python · TypeScript · C · C++ · SQL
+**Speaks:** Portuguese · English · Japanese · French · Spanish
+
+📫 tonaszuno@gmail.com · [LinkedIn](https://linkedin.com/in/antonio-couto-b93a142b0)
